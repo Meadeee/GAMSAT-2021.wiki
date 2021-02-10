@@ -11,9 +11,9 @@ Welcome to the GAMSAT-2021 wiki!
 ## [Organic Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Organic-Chemistry)
 
 ## [Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Chemistry)
-# 
-## [Biology](https://github.com/Meadeee/GAMSAT-2021/wiki/Biology)
 
+## [Biology](https://github.com/Meadeee/GAMSAT-2021/wiki/Biology)
+# 
 ## [Revision List](https://github.com/Meadeee/GAMSAT-2021/wiki/Revision-List)
 
 ## [Info](https://github.com/Meadeee/GAMSAT-2021/wiki/Info)
