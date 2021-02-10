@@ -2,7 +2,7 @@
 Welcome to the GAMSAT-2021 wiki!
 
 # Sections
-## Reasoning in humanities
+## [Reasoning in humanitites](https://github.com/Meadeee/GAMSAT-2021/wiki/Reasoning-in-humanities)
 
 ## Written communication
 
