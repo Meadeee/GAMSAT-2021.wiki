@@ -6,9 +6,9 @@ Welcome to the GAMSAT-2021 wiki!
 
 ## [Written Communication](https://github.com/Meadeee/GAMSAT-2021/wiki/Written-Communication)
 
-## [Physics & Mathmatics](https://github.com/Meadeee/GAMSAT-2021/wiki/Physics & Mathmatics)
+## [Physics & Mathematics](https://github.com/Meadeee/GAMSAT-2021/wiki/Physics-&-Mathematics)
 
-## [Organic Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Organic Chemistry)
+## [Organic Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Organic-Chemistry)
 
 ## [Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Chemistry)
 # 
