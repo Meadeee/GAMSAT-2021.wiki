@@ -4,18 +4,18 @@ Welcome to the GAMSAT-2021 wiki!
 # Sections
 ## [Reasoning in humanitites](https://github.com/Meadeee/GAMSAT-2021/wiki/Reasoning-in-humanities)
 
-## Written communication
+## [Written Communication](https://github.com/Meadeee/GAMSAT-2021/wiki/Written-Communication)
 
-## Physics & Mathmatics
+## [Physics & Mathmatics](https://github.com/Meadeee/GAMSAT-2021/wiki/Physics & Mathmatics)
 
-## Organic Chemistry
+## [Organic Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Organic Chemistry)
 
-## Chemistry
+## [Chemistry](https://github.com/Meadeee/GAMSAT-2021/wiki/Chemistry)
 # 
-## Biology
+## [Biology](https://github.com/Meadeee/GAMSAT-2021/wiki/Biology)
 
-## Revision List
+## [Revision List](https://github.com/Meadeee/GAMSAT-2021/wiki/Revision List)
 
-## Info
+## [Info ](https://github.com/Meadeee/GAMSAT-2021/wiki/Info)
 
 ![Big Cry](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fsearch%2Fcrying-meme-gifs&psig=AOvVaw3CDHsa38kuagSTUpAdngeD&ust=1613078563153000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOit4oqg4O4CFQAAAAAdAAAAABAD)
