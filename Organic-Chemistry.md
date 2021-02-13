@@ -1,6 +1,8 @@
 # Organic Chemistry
 ### Molecular Structure of Organic compounds
 ### Stereo Chemistry
+
+[Stereochemistry](https://www.khanacademy.org/science/organic-chemistry/stereochemistry-topic#chirality-r-s-system)
 ### Aromatics
 ### Alcohols
 ### Aldehydes and Ketones
