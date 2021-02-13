@@ -26,6 +26,7 @@ An object at rest remains at rest, or if in motion, remains in motion at a const
 ###   work 
 
 # Graphs
+### Instentanious Velocity
 # Waves 
 ### Progressive Waves
 ![Progressive Wave](https://cdn1.byjus.com/wp-content/uploads/2020/07/Progressive-wave-Displacement-Relation-1.png)
