@@ -1,5 +1,5 @@
 # Chemistry
-
+## Naming Molecular Compounds
 ## 	Atom and molecules
 ![Atom](https://www.s-cool.co.uk/gifs/g-che-atomic-dia30.gif)
 ##  	The Periodic Table
